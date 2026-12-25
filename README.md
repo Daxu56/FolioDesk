@@ -1,6 +1,8 @@
 ![FolioDesk: expandable folders and desktop widgets](FolioDesk-Banner.png)
 
-# FolioDesk for Windows
+# FolioDesk for Windows 11
+
+**Platform: Windows 11 only.**
 
 FolioDesk is a free, open-source desktop organizer for Windows. Keep files and shortcuts in expandable folders and personalize your desktop with widgets.
 
@@ -24,11 +26,22 @@ The refreshed widget catalog brings four types, 17 designs and 15 new finishes. 
 
 ## See FolioDesk
 
-![A Liquid Glass folder closed and expanded on the desktop](docs/screenshots/liquid-glass.png)
+
+### Feature demos
+
+These demos show features in an earlier version.
+
+#### Materials
+
+![Changing folder materials](https://github.com/user-attachments/assets/e31265eb-e0a1-4d7b-a0d3-972f498473c7)
+
+#### Visual search
+
+<img width="512" height="288" alt="Searching in a folder" src="https://github.com/user-attachments/assets/66d27e4b-64bd-4c1e-95f2-dee32e33698f" />
 
 ## Installation
 
-FolioDesk 1.5 runs on 64-bit Windows. Download `FolioDesk-Setup-V1.5.exe` from the release and follow the installer, choosing the suggested content location or another folder. The installer is unsigned.
+FolioDesk 1.5 runs on 64-bit Windows 11. Download `FolioDesk-Setup-V1.5.exe` from the release and follow the installer, choosing the suggested content location or another folder. The installer is unsigned.
 
 To update an existing installation, exit FolioDesk from the system tray and run the new installer over it. Keep the proposed file location to preserve your profile, folders and storage locations.
 
